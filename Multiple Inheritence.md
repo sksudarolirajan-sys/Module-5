@@ -32,6 +32,6 @@ To write a Python program to calculate **Add, Sub & Division** using **Multiple 
 
 <img width="857" height="312" alt="image" src="https://github.com/user-attachments/assets/9af444e9-2ff6-47de-a75c-e479b29199a0" />
 
-#RESULT
+RESULT
 
 Expected output is achieved
