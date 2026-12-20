@@ -12,8 +12,12 @@ To write a Python program that creates a **Student** class with a **default cons
 
 ## 🧾 Program
 
-Add code here
+<img width="827" height="267" alt="image" src="https://github.com/user-attachments/assets/022046fd-5103-4bfc-9189-77280e6c3709" />
 
 ## Output
 
+<img width="842" height="132" alt="image" src="https://github.com/user-attachments/assets/a06b0ed6-fcb5-4e53-9936-8062b33ed0ba" />
+
 ## Result
+
+Expected output is achieved
