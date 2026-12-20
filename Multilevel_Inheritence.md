@@ -34,6 +34,6 @@ To write a Python program that uses multilevel inheritance to get and display a 
 
 <img width="862" height="392" alt="image" src="https://github.com/user-attachments/assets/e28c8477-42bf-41a7-ac3e-0b8c24722b6b" />
 
-#RESULT
+RESULT
 
 Expected output is achieved
